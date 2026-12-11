@@ -13,11 +13,27 @@ void main() {
   testWidgets('Splash screen opens onboarding', (WidgetTester tester) async {
     await tester.pumpWidget(const MyApp());
     expect(find.text('FlexiFit'), findsOneWidget);
-    expect(find.text('Get Started'), findsOneWidget);
+    expect(find.text('Continue'), findsOneWidget);
+
+    await tester.tap(find.text('Continue'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Welcome'), findsOneWidget);
+    expect(find.text('Find a gym nearby'), findsOneWidget);
+
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Choose a 1, 3 or 7-day pass'), findsOneWidget);
+
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Hit the gym'), findsOneWidget);
 
     await tester.tap(find.text('Get Started'));
     await tester.pumpAndSettle();
 
-    expect(find.text('Welcome'), findsOneWidget);
+    expect(find.text('Welcome back'), findsOneWidget);
   });
 }

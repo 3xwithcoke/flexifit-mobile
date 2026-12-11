@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'dart:async';
 
-import 'onboarding_page.dart';
+import 'onboarding_screen1_page.dart';
 
 class SplashScreenPage extends StatefulWidget {
   const SplashScreenPage({super.key});
@@ -17,7 +17,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
   @override
   void initState() {
     super.initState();
-    _navigationTimer = Timer(const Duration(seconds: 2), _openOnboarding);
+    _navigationTimer = Timer(const Duration(seconds: 3), _openOnboarding);
   }
 
   @override
@@ -85,7 +85,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
               const Spacer(),
               ElevatedButton(
                 onPressed: _openOnboarding,
-                child: const Text('Get Started'),
+                child: const Text('Continue'),
               ),
             ],
           ),
