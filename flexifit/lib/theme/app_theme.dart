@@ -4,8 +4,33 @@ ThemeData getApplicationTheme() {
   return ThemeData(
     useMaterial3: true,
     brightness: Brightness.dark,
+    fontFamily: 'OpenSans',
     primaryColor: const Color(0xFF171717),
     scaffoldBackgroundColor: const Color(0xFF171717),
+    textTheme: const TextTheme(
+      headlineLarge: TextStyle(
+        fontFamily: 'OpenSans',
+        fontWeight: FontWeight.w800,
+      ),
+      headlineMedium: TextStyle(
+        fontFamily: 'OpenSans',
+        fontWeight: FontWeight.w800,
+      ),
+      headlineSmall: TextStyle(
+        fontFamily: 'OpenSans',
+        fontWeight: FontWeight.w800,
+      ),
+      titleLarge: TextStyle(
+        fontFamily: 'OpenSans',
+        fontWeight: FontWeight.w700,
+      ),
+      bodyLarge: TextStyle(fontFamily: 'OpenSans'),
+      bodyMedium: TextStyle(fontFamily: 'OpenSans'),
+      labelLarge: TextStyle(
+        fontFamily: 'OpenSans',
+        fontWeight: FontWeight.w700,
+      ),
+    ),
     colorScheme: const ColorScheme.dark(
       primary: Color(0xFF171717),
       onPrimary: Colors.white,
@@ -16,7 +41,11 @@ ThemeData getApplicationTheme() {
     ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
-        textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+        textStyle: const TextStyle(
+          fontFamily: 'OpenSans',
+          fontSize: 18,
+          fontWeight: FontWeight.w700,
+        ),
         backgroundColor: Colors.white,
         foregroundColor: Colors.black,
         minimumSize: const Size.fromHeight(52),
@@ -27,7 +56,10 @@ ThemeData getApplicationTheme() {
     textButtonTheme: TextButtonThemeData(
       style: TextButton.styleFrom(
         foregroundColor: Colors.white,
-        textStyle: const TextStyle(fontWeight: FontWeight.w700),
+        textStyle: const TextStyle(
+          fontFamily: 'OpenSans',
+          fontWeight: FontWeight.w700,
+        ),
       ),
     ),
     inputDecorationTheme: InputDecorationTheme(
@@ -58,6 +90,7 @@ ThemeData getApplicationTheme() {
       elevation: 4,
       shadowColor: Colors.black,
       titleTextStyle: TextStyle(
+        fontFamily: 'OpenSans',
         fontSize: 16,
         color: Colors.white,
         fontWeight: FontWeight.bold,
