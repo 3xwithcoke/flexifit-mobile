@@ -13,7 +13,11 @@ class BookingPage extends StatelessWidget {
           children: const [
             Text(
               'Choose a gym',
-              style: TextStyle(fontSize: 28, fontWeight: FontWeight.w800),
+              style: TextStyle(
+                fontFamily: 'OpenSans',
+                fontSize: 28,
+                fontWeight: FontWeight.w800,
+              ),
             ),
             SizedBox(height: 8),
             Text(
@@ -77,7 +81,13 @@ class _GymBookingCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(name, style: const TextStyle(fontWeight: FontWeight.w800)),
+                Text(
+                  name,
+                  style: const TextStyle(
+                    fontFamily: 'OpenSans',
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
                 const SizedBox(height: 4),
                 Text(
                   location,
@@ -89,7 +99,13 @@ class _GymBookingCard extends StatelessWidget {
               ],
             ),
           ),
-          Text(price, style: const TextStyle(fontWeight: FontWeight.w700)),
+          Text(
+            price,
+            style: const TextStyle(
+              fontFamily: 'OpenSans',
+              fontWeight: FontWeight.w700,
+            ),
+          ),
         ],
       ),
     );
