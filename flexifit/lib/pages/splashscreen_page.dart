@@ -51,7 +51,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
                 width: 72,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
-                  color: Colors.amber,
+                  color: Colors.white,
                   borderRadius: BorderRadius.circular(18),
                 ),
                 child: const Icon(
@@ -69,7 +69,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
                   height: 1,
                   fontWeight: FontWeight.w800,
                   letterSpacing: -1.5,
-                  color: Colors.black,
+                  color: Colors.white,
                 ),
               ),
               const SizedBox(height: 12),
@@ -78,7 +78,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 16,
-                  color: Colors.black87,
+                  color: Color(0xFFB0B0B0),
                   letterSpacing: 0.3,
                 ),
               ),

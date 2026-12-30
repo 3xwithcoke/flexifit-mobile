@@ -30,13 +30,13 @@ class OnboardingPage extends StatelessWidget {
             const SizedBox(height: 12),
             const Text(
               'Discover gyms close to you and choose the one that fits.',
-              style: TextStyle(fontSize: 16, color: Colors.black87),
+              style: TextStyle(fontSize: 16, color: Color(0xFFB0B0B0)),
             ),
             const SizedBox(height: 40),
             const Center(
               child: DecoratedBox(
                 decoration: BoxDecoration(
-                  color: Colors.amber,
+                  color: Color(0xFF262626),
                   shape: BoxShape.circle,
                 ),
                 child: Padding(
@@ -44,7 +44,7 @@ class OnboardingPage extends StatelessWidget {
                   child: Icon(
                     Icons.location_on_outlined,
                     size: 72,
-                    color: Colors.black,
+                    color: Colors.white,
                   ),
                 ),
               ),

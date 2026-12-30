@@ -24,7 +24,7 @@ class LoginPage extends StatelessWidget {
               const SizedBox(height: 8),
               const Text(
                 'Sign in to continue your training.',
-                style: TextStyle(color: Colors.black87, fontSize: 16),
+                style: TextStyle(color: Color(0xFFB0B0B0), fontSize: 16),
               ),
               const SizedBox(height: 32),
               TextField(
@@ -59,7 +59,7 @@ class LoginPage extends StatelessWidget {
                 children: [
                   const Text(
                     "Don't have an account? ",
-                    style: TextStyle(color: Colors.black87),
+                    style: TextStyle(color: Color(0xFFB0B0B0)),
                   ),
                   TextButton(
                     onPressed: () {

@@ -19,14 +19,14 @@ class DashboardPage extends StatelessWidget {
             const SizedBox(height: 8),
             const Text(
               'Find a gym and make the most of your pass.',
-              style: TextStyle(fontSize: 16, color: Colors.black87),
+              style: TextStyle(fontSize: 16, color: Color(0xFFB0B0B0)),
             ),
             const SizedBox(height: 24),
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: Colors.amber,
+                color: Color(0xFF262626),
                 borderRadius: BorderRadius.circular(20),
               ),
               child: const Column(

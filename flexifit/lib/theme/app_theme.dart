@@ -3,31 +3,39 @@ import 'package:flutter/material.dart';
 ThemeData getApplicationTheme() {
   return ThemeData(
     useMaterial3: true,
-    primarySwatch: Colors.amber,
-    scaffoldBackgroundColor: Colors.green[200],
+    brightness: Brightness.dark,
+    primaryColor: const Color(0xFF171717),
+    scaffoldBackgroundColor: const Color(0xFF171717),
+    colorScheme: const ColorScheme.dark(
+      primary: Color(0xFF171717),
+      onPrimary: Colors.white,
+      surface: Color(0xFF262626),
+      onSurface: Colors.white,
+      secondary: Color(0xFF4A4A4A),
+      onSecondary: Colors.white,
+    ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
-        textStyle: const TextStyle(
-          fontSize: 18,
-          color: Colors.white,
-          fontWeight: FontWeight.w400,
-        ),
-        backgroundColor: const Color.fromARGB(255, 22, 22, 22),
-        foregroundColor: Colors.white,
+        textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+        backgroundColor: Colors.white,
+        foregroundColor: Colors.black,
         minimumSize: const Size.fromHeight(52),
         elevation: 2,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(50)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),
     ),
     textButtonTheme: TextButtonThemeData(
       style: TextButton.styleFrom(
-        foregroundColor: Colors.black,
+        foregroundColor: Colors.white,
         textStyle: const TextStyle(fontWeight: FontWeight.w700),
       ),
     ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
-      fillColor: Colors.white,
+      fillColor: const Color(0xFF262626),
+      labelStyle: const TextStyle(color: Color(0xFFB0B0B0)),
+      hintStyle: const TextStyle(color: Color(0xFF909090)),
+      prefixIconColor: const Color(0xFFB0B0B0),
       floatingLabelBehavior: FloatingLabelBehavior.never,
       border: OutlineInputBorder(
         borderRadius: BorderRadius.circular(14),
@@ -35,23 +43,23 @@ ThemeData getApplicationTheme() {
       ),
       enabledBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(14),
-        borderSide: BorderSide.none,
+        borderSide: const BorderSide(color: Color(0xFF4A4A4A)),
       ),
       focusedBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(14),
-        borderSide: const BorderSide(color: Colors.amber, width: 2),
+        borderSide: const BorderSide(color: Color(0xFFE0E0E0), width: 1.5),
       ),
       contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
     ),
     appBarTheme: const AppBarTheme(
       centerTitle: true,
-      backgroundColor: Colors.amber,
-      foregroundColor: Colors.black,
+      backgroundColor: Color(0xFF171717),
+      foregroundColor: Colors.white,
       elevation: 4,
       shadowColor: Colors.black,
       titleTextStyle: TextStyle(
         fontSize: 16,
-        color: Colors.black,
+        color: Colors.white,
         fontWeight: FontWeight.bold,
       ),
     ),
