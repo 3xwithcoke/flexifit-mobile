@@ -70,7 +70,13 @@ class LoginPage extends StatelessWidget {
                         ),
                       );
                     },
-                    child: const Text('Register'),
+                    child: const Text(
+                      'Register',
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
                   ),
                 ],
               ),
