@@ -20,7 +20,7 @@ class SignupPage extends StatelessWidget {
               const SizedBox(height: 8),
               const Text(
                 'Create your account and start moving.',
-                style: TextStyle(color: Colors.grey, fontSize: 16),
+                style: TextStyle(color: Colors.black87, fontSize: 16),
               ),
               const SizedBox(height: 32),
               TextField(
@@ -65,19 +65,13 @@ class SignupPage extends StatelessWidget {
                 children: [
                   const Text(
                     'Already have an account? ',
-                    style: TextStyle(color: Colors.grey),
+                    style: TextStyle(color: Colors.black87),
                   ),
                   TextButton(
                     onPressed: () {
                       Navigator.pop(context);
                     },
-                    child: const Text(
-                      'Login',
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
+                    child: const Text('Login'),
                   ),
                 ],
               ),

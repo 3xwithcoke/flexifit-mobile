@@ -13,8 +13,35 @@ ThemeData getApplicationTheme() {
           fontWeight: FontWeight.w400,
         ),
         backgroundColor: const Color.fromARGB(255, 22, 22, 22),
+        foregroundColor: Colors.white,
+        minimumSize: const Size.fromHeight(52),
+        elevation: 2,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(50)),
       ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        foregroundColor: Colors.black,
+        textStyle: const TextStyle(fontWeight: FontWeight.w700),
+      ),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: Colors.white,
+      floatingLabelBehavior: FloatingLabelBehavior.never,
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide.none,
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide.none,
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: const BorderSide(color: Colors.amber, width: 2),
+      ),
+      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
     ),
     appBarTheme: const AppBarTheme(
       centerTitle: true,

@@ -27,14 +27,23 @@ class OnboardingScreen2Page extends StatelessWidget {
             const SizedBox(height: 12),
             const Text(
               'Pick the pass that matches your workout schedule.',
-              style: TextStyle(fontSize: 16, color: Colors.grey),
+              style: TextStyle(fontSize: 16, color: Colors.black87),
             ),
             const SizedBox(height: 40),
             const Center(
-              child: Icon(
-                Icons.calendar_today_outlined,
-                size: 100,
-                color: Colors.grey,
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: Colors.amber,
+                  shape: BoxShape.circle,
+                ),
+                child: Padding(
+                  padding: EdgeInsets.all(28),
+                  child: Icon(
+                    Icons.calendar_today_outlined,
+                    size: 72,
+                    color: Colors.black,
+                  ),
+                ),
               ),
             ),
             const Spacer(),

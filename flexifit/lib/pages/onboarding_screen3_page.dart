@@ -27,14 +27,23 @@ class OnboardingScreen3Page extends StatelessWidget {
             const SizedBox(height: 12),
             const Text(
               'Show up, work out, and keep moving at your own pace.',
-              style: TextStyle(fontSize: 16, color: Colors.grey),
+              style: TextStyle(fontSize: 16, color: Colors.black87),
             ),
             const SizedBox(height: 40),
             const Center(
-              child: Icon(
-                Icons.fitness_center_rounded,
-                size: 100,
-                color: Colors.grey,
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: Colors.amber,
+                  shape: BoxShape.circle,
+                ),
+                child: Padding(
+                  padding: EdgeInsets.all(28),
+                  child: Icon(
+                    Icons.fitness_center_rounded,
+                    size: 72,
+                    color: Colors.black,
+                  ),
+                ),
               ),
             ),
             const Spacer(),
