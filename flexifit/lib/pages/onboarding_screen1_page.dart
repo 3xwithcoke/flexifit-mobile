@@ -8,7 +8,10 @@ class OnboardingPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Welcome'), automaticallyImplyLeading: false),
+      appBar: AppBar(
+        title: const Text('Welcome'),
+        automaticallyImplyLeading: false,
+      ),
       body: SafeArea(
         minimum: const EdgeInsets.fromLTRB(24, 12, 24, 24),
         child: Column(
