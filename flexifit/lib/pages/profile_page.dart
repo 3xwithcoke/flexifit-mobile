@@ -18,7 +18,7 @@ class ProfilePage extends StatelessWidget {
             ),
             SizedBox(height: 16),
             Text(
-              'Alex Morgan',
+              'Suraj Maharjan',
               style: TextStyle(fontSize: 28, fontWeight: FontWeight.w800),
             ),
             SizedBox(height: 4),
